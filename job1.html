@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            background-color: #fff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        header .logo {
+            display: flex;
+            align-items: center;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        header .logo::before {
+            content: "👤";
+            margin-right: 8px;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .content {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 25px;
+            margin-bottom: 30px;
+        }
+
+        .card h2 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            margin-bottom: 10px;
+        }
+
+        .skills {
+            margin-bottom: 30px;
+        }
+
+        .skills h2 {
+            font-size: 24px;
+            color: #1e3c72;
+            margin-bottom: 20px;
+        }
+
+        .skills-container {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .skills-column {
+            width: 48%;
+        }
+
+        .skills-column h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #1e3c72;
+        }
+
+        .skills-column ul {
+            padding-left: 20px;
+        }
+
+        .skills-column li {
+            margin-bottom: 8px;
+        }
+
+        .experience h2, .hobbies h2 {
+            font-size: 24px;
+            color: #1e3c72;
+            margin-bottom: 20px;
+        }
+
+        .experience h3, .hobbies h3 {
+            font-size: 18px;
+            margin: 15px 0 8px;
+            padding-bottom: 5px;
+            border-bottom: 1px dashed #ccc;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #fff;
+            color: #777;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">我的个人主页</div>
+        <nav>
+            <a href=" ">首页</a >
+            <a href="#">关于我</a >
+            <a href="#">技能</a >
+            <a href="#">实践经历</a >
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>探索我的成长与热爱</h1>
+        <p>记录学习历程与兴趣分享</p >
+    </section>
+
+    <div class="content">
+        <div class="card">
+            <h2>关于我</h2>
+            <p>毕业院校：XX大学</p >
+            <p>优势学科：计算机科学与技术</p >
+            <p>记录学习的历程，时间和收到的帮助与成长</p >
+        </div>
+
+        <div class="skills">
+            <h2>技能</h2>
+            <div class="skills-container">
+                <div class="skills-column">
+                    <h3>专业技能</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>HTML/CSS</li>
+                        <li>JavaScrit</li>
+                    </ul>
+                </div>
+                <div class="skills-column">
+                    <h3>软技能</h3>
+                    <ul>
+                        <li>团队协作</li>
+                        <li>沟通能力</li>
+                        <li>时间管理</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="experience">
+            <h2>实践经历</h2>
+            <h3>项目实践 校园网站开发</h3>
+            <p>采用实践经历，帮助校园网站开发</p >
+            <h3>校园经历 学生会宣传部部长</h3>
+        </div>
+
+        <div class="hobbies">
+            <h2>兴趣爱好</h2>
+            <h3>摄影</h3>
+            <p>参加校园宣传工作</p >
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 我的个人主页 版权所有</p >
+    </footer>
+</body>
+</html>
